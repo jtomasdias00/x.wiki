@@ -2,7 +2,7 @@
 
 - ### First Issue
 
-This will describe the process of implementing the Input Animation Placeholder Component. Link [here](inputplaceholder-ces1.md)
+This will describe the process of implementing the Input Animation Placeholder Component. Link [here](inputplaceholder.md)
 
 - ### Second Issue
 
