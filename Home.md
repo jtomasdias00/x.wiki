@@ -6,4 +6,4 @@ This will describe the process of implementing the Input Animation Placeholder C
 
 - ### Second Issue
 
-This will describe the process of implementing the Highlight Component. Link [here](highlight-ces2.md)
+This will describe the process of implementing the Highlight Component. Link [here](highlight.md)
