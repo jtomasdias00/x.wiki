@@ -74,7 +74,7 @@ animatePlaceholder(): void {
       }
     }
 ```
-This method is reposnsible for cycling through the placeholder text array and displaying it.
+This method is responsible for cycling through the placeholder text array and displaying it.
 The ```setTimeout``` function is used to set the placeholder text and the class ```visible``` is added to the ```placeholder``` element timing itself with the animations provided by the ```scss``` file created for the purpose.
 ```scss
 .form-group{
