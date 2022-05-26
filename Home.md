@@ -4,7 +4,7 @@ We will be describing the process of contributing to the Empathy.Co Interface X 
 
 Empathy is a company that develops products for retail oriented web services both for front and backend operations clustered in what is called the empathy Platform. This paltform is actually used by some companies with extensive active user bases like Carrefour, Pull&Bear, and Kroger. Interface X is the name given to the project we contributed to, more specifically the components it uses
 
-### How alive is the project?
+### 📈How alive is the project?
 
 Empathy itself was founded in 2012, however we assume that this project must have started in July 16 2019 due to the fact that it is the date of the first commit action performed on the repository available to the common external contributor. The graph below shows the contributions done to the repository in each month and shows that the repository has been active with a decent number of commits being made each month by a plethora  of contributors, mostly from the company itself with some external ones. With 7 open issues at the time of writting this, 15 ongoing pull requests, 44 stars on github we can say that the project is of a medium size, which is to be expected due to the niche area where it is included.
 
@@ -12,21 +12,21 @@ For further evidence of the livelyhood of this project it is important to note t
 
 ![Graph](https://user-images.githubusercontent.com/92992717/170298295-cd02a7ca-008b-4297-b3e2-f234fafae234.jpg)
 
-### What are the technologies involved?
+### ⚙What are the technologies involved?
 
 The technologies used for this project range from Typescript to Vue, React, Gherkin and by extension of these also HTML, CSS and JavaScript. For this issue, the main ones where the Vue framework and by extension, HTML, CSS and JavaScript. For version control we used Git and as a package manager for the Interface X project it is used NPM. It is also important to note the available documentation of the Empathy Platform at [https://docs.empathy.co/](https://docs.empathy.co/)
 
-### Is the project in a development phase or maintenance/evolution phase?
+### 💡Is the project in a development phase or maintenance/evolution phase?
 
 We assume that the project is still in the development stage - because the main contributors did not yet implement some modules, and there are still some open issues. But, the number of commits is declining. So we assume that the project is in the development phase, but it is slowing down - a common issue with open-source projects, sometimes, they can freeze for a while.
 
 Although not entirely clear based solely on the available information on the company and product, it is possible to assume that Interface X is already a part of the offered services by Empathy, which would mean that it has passed the development phase, but very active on its current maintenance/evolution phase, wanting to phase out new features to their clients.
 
-### Community
+### 👨‍👨‍👦‍👦Community
 
 Community-Wise we can see that most of the current community is based on the Github repository. Communication is mostly done through comments on the issues and is usually not slow, having replies at most taken 3 days and on the best scenario having been instantaneous.
 
-## Design
+## 📝Design
 
 In order to contribute to the repository of the ```x-components``` we should first understand the architecture that surrounds it. Let's take a look at this graph.
 
@@ -43,7 +43,7 @@ Without altering the entire application, the behavior can be changed. Different 
 
   The x architecture is based on the ```flux pattern``` provided by the ```vuex``` library.This allows to better manage state in a large scale application.
 
-## The Issues
+## 💻The Issues
 
 - ### First Issue
 
