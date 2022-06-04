@@ -57,4 +57,6 @@ Without altering the entire application, the behavior can be changed. Different 
 <br/>
 <br/>
 
+We also include a maintainability status report to better understand the quality of the existing Knowledge Artefacts. Link [here](maintainability)
+
 Both of the issues relate to the [Empathy.Co Interface X repository](https://github.com/empathyco/x) and both reports provide helpful links for better traceability with issues, documentation available and pull requests
