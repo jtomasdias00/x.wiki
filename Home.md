@@ -54,7 +54,7 @@ Without altering the entire application, the behavior can be changed. Different 
 📋 This will describe the process of implementing the Highlight Component. Link [here](highlight.md)
 
 <br/>
-📑 We also include a [maintainability status report](Maintainability) to better understand the quality of the existing Knowledge Artefacts.
+📑 We also include a maintainability status [report](Maintainability) to better understand the quality of the existing Knowledge Artefacts.
 <br/>
 <br/>
 
